@@ -21,7 +21,7 @@ Each request from the Office client and the corresponding response from the Shar
 
 Certain information about a web session is displayed in the columns of the Web Sessions List. For FSSHTTP over HTTP protocol, the MS Protocol column is displayed to specify the top-level protocol that is used for the session. Figure 1 shows FSSHTTP over HTTP session, in which a Word file is retrieved from the SharePoint server endpoint “/_vti_bin/cellstorage.svc/CellStorageService”. 
 
-**Figure 1: A view of the Web Session List showing FSSHTTP over HTTP sessions
+**Figure 1: A view of the Web Session List showing FSSHTTP over HTTP sessions**
 ![Figure1](https://raw.githubusercontent.com/OfficeDev/MAPI-Inspector-for-Fiddler/master/Wiki-Images/FSSHTTPWOPIWebSession.png)
 For complete details about using the Web Sessions List to aid analysis of HTTP traffic, see the “Fiddler Help” documentation or consult the book, [*Debugging with Fiddler*](http://fiddlerbook.com/book/), by Eric Lawrence.
 
@@ -30,6 +30,6 @@ You can use the FSSHTTPandWOPI Inspector to view the request and the response of
 
 The request and the response appear in the top and bottom panel, respectively, under the *FSSHTTPandWOPI* Inspector tab. To compare parsed data to raw data, click on the *Raw* tab. Figure 2 shows the request and the response bodies for a file synchronization between an Office desktop client Word and a SharePoint server under the FSSHTTPandWOPI Inspector.
 
-**Figure 2: The FSSHTTPandWOPI Inspector displays the request and the response of an FSSHTTP over HTTP session
+**Figure 2: The FSSHTTPandWOPI Inspector displays the request and the response of an FSSHTTP over HTTP session**
 ![Figure2](https://raw.githubusercontent.com/OfficeDev/MAPI-Inspector-for-Fiddler/master/Wiki-Images/FSSHTTPWOPIRequestResponse)
 The request/response data is parsed into fields according to [MS-FSSHTTP 2.2.3] (https://msdn.microsoft.com/en-us/library/dd961936(v=office.12).aspx). If a field has subfields, the field's name is preceded by a plus sign. Click to expose the subfields and their values. Figure 2 shows the expanded fields with exposed subfields.
