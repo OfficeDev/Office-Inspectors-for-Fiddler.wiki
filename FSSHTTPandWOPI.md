@@ -5,9 +5,9 @@ The File Synchronization via SOAP over HTTP Protocol (FSSHTTP) and the Web Appli
 The FSSHTTPandWOPI Inspector allows Fiddler users to view client requests and SharePoint server responses that use FSSHTTP or WOPI over HTTP protocol. See [MS-FSSHTTP](https://msdn.microsoft.com/en-us/library/dd943623%28v=office.12%29.aspx), [MS-FSSHTTPD](https://msdn.microsoft.com/en-us/library/ee365790%28v=office.12%29.aspx), [MS-FSSHTTPB](https://msdn.microsoft.com/en-us/library/dd965780%28v=office.12%29.aspx), and [MS-WOPI](https://msdn.microsoft.com/en-us/library/hh622722%28v=office.12%29.aspx) for protocol specifications. 
 
 Table of Contents:
-* Configuring Fiddler to Capture Traffic between Client and SharePoint
-* Viewing Traffic between Client and SharePoint
-* Viewing the Request and the Response of a Session
+- [Configuring Fiddler to Capture Traffic between Client and SharePoint](#configuring-fiddler-to-capture-traffic between-client-and-sharePoint)
+- [Viewing Traffic between Client and SharePoint](#viewing-traffic-between-client-and-sharePoint)
+- [Viewing the Request and the Response of a Session](#viewing-the-request-and-the-response-of-a-session)
 
 ##Configuring Fiddler to Capture Traffic between Client and SharePoint
 If client/SharePoint traffic is encrypted, you must configure Fiddler to decrypt HTTPS traffic. Otherwise, Fiddler is not able to display the request and response data in the FSSHTTPandWOPI Inspector. You may also want to configure Fiddler to filter out traffic that is not client/SharePoint.
