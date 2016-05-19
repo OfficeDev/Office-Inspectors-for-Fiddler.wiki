@@ -5,8 +5,8 @@ The File Synchronization via SOAP over HTTP Protocol (FSSHTTP) and the Web Appli
 The FSSHTTPandWOPI Inspector allows Fiddler users to view client requests and SharePoint server responses that use FSSHTTP or WOPI over HTTP protocol. See [MS-FSSHTTP](https://msdn.microsoft.com/en-us/library/dd943623%28v=office.12%29.aspx), [MS-FSSHTTPD](https://msdn.microsoft.com/en-us/library/ee365790%28v=office.12%29.aspx), [MS-FSSHTTPB](https://msdn.microsoft.com/en-us/library/dd965780%28v=office.12%29.aspx), and [MS-WOPI](https://msdn.microsoft.com/en-us/library/hh622722%28v=office.12%29.aspx) for protocol specifications. 
 
 Table of Contents:
-- [Configuring Fiddler to Capture Traffic between Client and SharePoint](#configuring-fiddler-to-capture-traffic between-client-and-SharePoint)
-- [Viewing Traffic between Client and SharePoint](#viewing-traffic-between-client-and-SharePoint)
+- [Configuring Fiddler to Capture Traffic between Client and SharePoint](#configuring-fiddler-to-capture-traffic between-client-and-sharepoint)
+- [Viewing Traffic between Client and SharePoint](#viewing-traffic-between-client-and-sharepoint)
 - [Viewing the Request and the Response of a Session](#viewing-the-request-and-the-response-of-a-session)
 
 ##Configuring Fiddler to Capture Traffic between Client and SharePoint
@@ -30,6 +30,6 @@ You can use the FSSHTTPandWOPI Inspector to view the request and the response of
 
 The request and the response appear in the top and bottom panel, respectively, under the *FSSHTTPandWOPI* Inspector tab. To compare parsed data to raw data, click on the *Raw* tab. Figure 2 shows the request and the response bodies for a file synchronization between an Office desktop client Word and a SharePoint server under the FSSHTTPandWOPI Inspector.
 
-Figure 2: The FSSHTTP Inspector displays the request and the response of an FSSHTTP over HTTP session
+Figure 2: The FSSHTTPandWOPI Inspector displays the request and the response of an FSSHTTP over HTTP session
 Insert image here
 The request/response data is parsed into fields according to [MS-FSSHTTP 2.2.3] (https://msdn.microsoft.com/en-us/library/dd961936(v=office.12).aspx). If a field has subfields, the field's name is preceded by a plus sign. Click to expose the subfields and their values. Figure 2 shows the expanded fields with exposed subfields.
