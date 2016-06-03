@@ -31,5 +31,5 @@ You can use the FSSHTTPandWOPI Inspector to view the request and the response of
 The request and the response appear in the top and bottom panel, respectively, under the *FSSHTTPandWOPI* Inspector tab. To compare parsed data to raw data, click on the *Raw* tab. Figure 2 shows the request and the response bodies for a file synchronization between an Office desktop client Word and a SharePoint server under the FSSHTTPandWOPI Inspector.
 
 **Figure 2: The FSSHTTPandWOPI Inspector displays the request and the response of an FSSHTTP over HTTP session**
-![Figure2](https://raw.githubusercontent.com/OfficeDev/MAPI-Inspector-for-Fiddler/master/Wiki-Images/FSSHTTPWOPIRequestResponse)
+![Figure2](https://raw.githubusercontent.com/OfficeDev/MAPI-Inspector-for-Fiddler/master/Wiki-Images/FSSHTTPWOPIRequestResponse.png)
 The request/response data is parsed into fields according to [MS-FSSHTTP 2.2.3] (https://msdn.microsoft.com/en-us/library/dd961936(v=office.12).aspx). If a field has subfields, the field's name is preceded by a plus sign. Click to expose the subfields and their values. Figure 2 shows the expanded fields with exposed subfields.
